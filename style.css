@@ -1,0 +1,72 @@
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg, #1fcaaa 0%, #dbac14 100%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.login-container, .dashboard {
+  background: #fff;
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.25);
+  text-align: center;
+  width: 600px;
+}
+
+h1 {
+  color: #0c78e3;
+}
+
+input, select, textarea {
+  width: 90%;
+  padding: 10px;
+  margin: 10px 0;
+  border: 1px solid black;
+  border-radius: 8px;
+}
+
+button {
+  background: #27ae60;
+  color: #fff;
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #2ecc71;
+}
+
+.error {
+  color: red;
+  margin-top: 10px;
+}
+
+.timetable {
+  margin-top: 20px;
+  padding: 15px;
+  border-radius: 12px;
+  background: #f8f9fa;
+  box-shadow: inset 0 2px 5px rgba(0,0,0,0.1);
+}
+.timetable table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 15px;
+}
+
+.timetable th, .timetable td {
+  border: 1px solid #333;
+  padding: 10px;
+  text-align: center;
+}
+
+.timetable th {
+  background: #3498db;
+  color: #be1a1a;
+}

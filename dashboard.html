@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Smart Timetable Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="dashboard">
+    <h1>Smart Timetable System</h1>
+    <h3 id="roleTitle"></h3>
+
+    <div class="departments">
+      <select id="departmentSelect">
+        <option value="">-- Select Department --</option>
+        <option value="CSE">CSE</option>
+        <option value="ECE">ECE</option>
+        <option value="EEE">EEE</option>
+        <option value="ME">ME</option>
+        <option value="CE">CE</option>
+      </select>
+
+      <select id="yearSelect">
+        <option value="">-- Select Year --</option>
+        <option value="1">1st Year</option>
+        <option value="2">2nd Year</option>
+        <option value="3">3rd Year</option>
+        <option value="4">4th Year</option>
+      </select>
+      <button onclick="showTimetable()">Show Timetable</button>
+    </div>
+
+    <div id="timetableDisplay" class="timetable"></div>
+
+    <div id="facultyTools" style="display:none; margin-top:20px;">
+      <h3>Modify Timetable (Faculty Only)</h3>
+      <textarea id="newTimetable" rows="6" cols="60" placeholder="Enter timetable in CSV format: Mon,Sub1,Sub2,..."></textarea>
+      <br>
+      <button onclick="saveTimetable()">Save Timetable</button>
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
